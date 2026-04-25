@@ -4,6 +4,8 @@
 
 This project implements an IoT-based weather dashboard using an ESP32 microcontroller. It features a DHT11 temperature and humidity sensor, four controllable LEDs (white, orange, blue, and green), and a web-based interface for monitoring and control.
 
+![Live Dashboard Screenshot](../images/Screenshot 2026-04-24 151807.png)
+
 ## Features
 
 - **Real-time Environmental Monitoring**: Reads temperature and humidity data from DHT11 sensor
@@ -74,6 +76,12 @@ This project implements an IoT-based weather dashboard using an ESP32 microcontr
 3. **Access the Dashboard**: Open a web browser and navigate to the IP address shown
 4. **Monitor Environment**: View real-time temperature and humidity readings
 5. **Control LEDs**: Use the ON/OFF buttons to control each LED color
+
+## Live Demo Video
+
+Watch the project demo here:
+
+[Live Video Demo](https://drive.google.com/file/d/1PrEjrq5wSltvE3L852ukKWDi5aOhI5Pl/view?usp=drivesdk)
 
 ## Web Interface Features
 
